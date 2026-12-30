@@ -15,4 +15,4 @@ Public GitHub Pages repository of `https://connection.easuys.com/`. Everything i
 
 ## Build and test
 
-A static page without scripts and without a build step. Open `index.html` in a browser to check a change.
+A static page without a build step. Its only script is the cookie-free Cloudflare Web Analytics beacon, which counts visits. Add no other scripts. Open `index.html` in a browser to check a change.
